@@ -51,7 +51,7 @@
     "@senojs/rollup-plugin-style-inject": "^0.2.0",
     "@storybook/addon-essentials": "^7.0.7",
     "@storybook/react": "7.0.7",
-    "@storybook/react-vite": "^7.0.7",
+    "@storybook/react-vite": "^11.0.6",
     "@testing-library/dom": "^10.4.1",
     "@testing-library/jest-dom": "^5.16.5",
     "@testing-library/react": "^16.3.3",
@@ -60,7 +60,7 @@
     "@types/react-dom": "^19.2.5",
     "@typescript-eslint/eslint-plugin": "^5.55.0",
     "@typescript-eslint/parser": "^5.55.0",
-    "@vitejs/plugin-react": "^3.1.0",
+    "@vitejs/plugin-react": "^6.3.1",
     "babel-loader": "^9.1.2",
     "chromatic": "^6.17.4-next.1",
     "eslint": "^8.36.0",
@@ -72,10 +72,10 @@
     "react-dom": "^19.2.8",
     "storybook": "^7.0.7",
     "typescript": "^5.9.3",
-    "vite": "^4.1.4",
+    "vite": "^8.4.4",
     "vite-dts": "^1.0.4",
     "vite-plugin-dts": "^2.1.0",
-    "vitest": "^0.29.3"
+    "vitest": "^5.1.2"
   },
   "description": "A simple package for adding Material Symbols to any React project.",
   "repository": {
