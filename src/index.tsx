@@ -55,7 +55,7 @@ const MaterialSymbolRender = <C extends ElementType>(
 	}: PolymorphicMaterialSymbolProps<C>,
 	ref: PolymorphicRef<C>
 ): ReactElement => {
-	const Component = onClick !== undefined ? 'button' : (as as ElementType) ?? 'span';
+	const Component = onClick !== undefined ? 'button' : ((as as ElementType) ?? 'span');
 	const style = { color, ...propStyle };
 
 	if (fill)

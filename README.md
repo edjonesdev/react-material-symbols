@@ -50,6 +50,19 @@ export default function App() {
 
 <https://react-material-symbols.vercel.app/>
 
+## Development
+
+Use the Node version in `.nvmrc`, then install and verify the project:
+
+```bash
+npm ci
+npm test
+npm run typecheck
+npm run build
+npm run test:package
+npm run build-storybook
+```
+
 ## Releasing
 
 Release Please opens a release PR after changes land on `main`. Merging that PR creates a GitHub

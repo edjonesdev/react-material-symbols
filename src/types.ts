@@ -24,7 +24,7 @@ export interface AsProperty<C extends React.ElementType> {
  */
 export type PolymorphicComponentProps<
 	C extends React.ElementType,
-	Properties = Record<string, unknown>
+	Properties = Record<string, unknown>,
 > = InheritableElementProps<C, Properties & AsProperty<C>>;
 
 /**
@@ -51,7 +51,7 @@ export type PolymorphicRef<C extends React.ElementType> = ComponentPropsWithRef<
  */
 export type ExtendableProps<
 	ExtendedProperties = Record<string, unknown>,
-	OverrideProperties = Record<string, unknown>
+	OverrideProperties = Record<string, unknown>,
 > = OverrideProperties & Omit<ExtendedProperties, keyof OverrideProperties>;
 
 /**
@@ -61,5 +61,5 @@ export type ExtendableProps<
  */
 export type InheritableElementProps<
 	C extends React.ElementType,
-	Properties = Record<string, unknown>
+	Properties = Record<string, unknown>,
 > = ExtendableProps<PropsOf<C>, Properties>;
