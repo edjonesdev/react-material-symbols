@@ -1,5 +1,23 @@
 # Changelog
 
+## [4.5.0](https://github.com/edjonesdev/react-material-symbols/compare/v4.4.0...v4.5.0) (2026-12-16)
+
+
+### Features
+
+* add support for React 19 ([251ee79](https://github.com/edjonesdev/react-material-symbols/commit/251ee797ab2e016257e57a062ffc3ca68a436b39))
+* add support for React 19 ([8e06065](https://github.com/edjonesdev/react-material-symbols/commit/8e06065fab38cb11f3d851f8490cfad259f41d78))
+* update Material Symbols ([d62d24a](https://github.com/edjonesdev/react-material-symbols/commit/d62d24a36ac46321c4c9168aa1ea6ac020650a0d))
+* update Material Symbols ([d123502](https://github.com/edjonesdev/react-material-symbols/commit/d1235024859a86cac35776511bb0c420a464b9b3))
+
+
+### Bug Fixes
+
+* repair npm package exports ([1a9a151](https://github.com/edjonesdev/react-material-symbols/commit/1a9a15124a723699545a175d2f447baaafe967f4))
+* repair npm package exports ([d1ab7aa](https://github.com/edjonesdev/react-material-symbols/commit/d1ab7aa1fcf3c2ec51aa9187ec357f5d8d9985e8))
+* stop bundling React into the published package ([1272f68](https://github.com/edjonesdev/react-material-symbols/commit/1272f6844f3850208292dfc134c8e57a50670672))
+* stop bundling React into the published package ([8ba76d9](https://github.com/edjonesdev/react-material-symbols/commit/8ba76d9e7ec880771c3360097ef2efedef6da73d))
+
 ## [4.4.0](https://github.com/ed-software/react-material-symbols/compare/v4.3.1...v4.4.0) (2024-03-12)
 
 
