@@ -40,7 +40,8 @@
     "eslint:fix": "eslint '**/*.{ts,tsx}' --fix",
     "test": "vitest run",
     "typecheck": "tsc --noEmit -p tsconfig.typecheck.json",
-    "test:package": "node scripts/test-package.mjs"
+    "test:package": "node scripts/test-package.mjs",
+    "update:icons": "node scripts/update-icons.mjs"
   },
   "peerDependencies": {
     "react": "^18.2.0 || ^19.0.0",
