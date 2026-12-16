@@ -24,7 +24,7 @@ Requires React 18.2 or React 19 (`react` and `react-dom` are peer dependencies).
 
 | Prop     | Type                                                     | Description                                                                                                                                                                                |
 | :------- | :------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `icon`   | `'10k' \| '10mp' \| ... 2368 more ... \| 'zoom_out_map'` | **Required**. The name of the icon to render.                                                                                                                                              |
+| `icon`   | `'10k' \| '10mp' \| ... 4302 more ... \| 'zoom_out_map'` | **Required**. The name of the icon to render.                                                                                                                                              |
 | `fill`   | `boolean \| undefined`                                   | **Default `false`**. Fill gives you the ability to modify the default icon style. A single icon can render both unfilled and filled states.                                                |
 | `weight` | `100 \| 200 \| ... 6 more ... \| 900 \| undefined`       | **Default `inherit`**. Weight defines the symbol’s stroke weight, with a range of weights between thin (100) and heavy (900). Weight can also affect the overall size of the symbol.       |
 | `grade`  | `number \| undefined`                                    | **Default `inherit`**. Weight and grade affect a symbol’s thickness. Adjustments to grade are more granular than adjustments to weight and have a small impact on the size of the symbol.  |
@@ -62,6 +62,25 @@ npm run build
 npm run test:package
 npm run build-storybook
 ```
+
+### Updating Material Symbols
+
+The fonts and icon-name union are generated from Google's official
+[`material-design-icons`](https://github.com/google/material-design-icons) repository:
+
+```bash
+npm run update:icons
+```
+
+This downloads the latest `master` versions of all three variable fonts and their shared
+codepoint list. To reproduce an exact set, pass an upstream commit SHA:
+
+```bash
+npm run update:icons -- 10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7
+```
+
+Review the generated changes, then run the checks above. The generator validates all downloads
+before replacing any files and reports icons added or removed upstream.
 
 ## Releasing
 
