@@ -32,7 +32,7 @@
     "build": "vite build && tsc --outDir dist --emitDeclarationOnly",
     "preview": "vite preview",
     "storybook": "storybook dev -p 6006",
-    "build-storybook": "storybook build --docs",
+    "build-storybook": "storybook build",
     "chromatic": "chromatic --exit-zero-on-changes",
     "prettier:check": "prettier --check '**/*.{js,mjs,ts,tsx}'",
     "prettier:write": "prettier --write '**/*.{js,mjs,ts,tsx}'",
