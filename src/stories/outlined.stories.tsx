@@ -5,4 +5,5 @@ export { Example, All } from './storybook';
 export default {
 	...storybook,
 	title: 'Outlined',
+	tags: ['autodocs'],
 };
