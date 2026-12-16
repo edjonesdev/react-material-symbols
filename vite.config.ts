@@ -12,9 +12,9 @@ export default defineConfig({
 	build: {
 		lib: {
 			entry: resolve(__dirname, 'src/index.tsx'),
-			name: 'React Material Symbols',
-			formats: ['es', 'umd'],
-			fileName: (format) => `index.${format}.js`,
+			name: 'ReactMaterialSymbols',
+			formats: ['es', 'cjs', 'umd'],
+			fileName: (format) => (format === 'cjs' ? 'index.cjs' : `index.${format}.js`),
 		},
 		rollupOptions: {
 			// React is a peer dependency, so it must never be bundled into the library.
