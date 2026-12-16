@@ -1,4 +1,4 @@
-# React Material Symbols ![NodeJS CI](https://github.com/ed-software/react-material-symbols/actions/workflows/ci.yml/badge.svg) ![Publish](https://github.com/ed-software/react-material-symbols/actions/workflows/publish.yml/badge.svg) ![Release](https://github.com/ed-software/react-material-symbols/actions/workflows/release.yml/badge.svg)
+# React Material Symbols ![NodeJS CI](https://github.com/edjonesdev/react-material-symbols/actions/workflows/ci.yml/badge.svg) ![Publish](https://github.com/edjonesdev/react-material-symbols/actions/workflows/publish.yml/badge.svg) ![Release](https://github.com/edjonesdev/react-material-symbols/actions/workflows/release.yml/badge.svg)
 
 A simple package for adding [Material Symbols](https://fonts.google.com/icons?icon.set=Material+Symbols) to any React project.
 
@@ -49,6 +49,13 @@ export default function App() {
 ## Demo
 
 <https://react-material-symbols.vercel.app/>
+
+## Releasing
+
+Release Please opens a release PR after changes land on `main`. Merging that PR creates a GitHub
+release, which triggers the npm publish workflow. The repository needs `PERSONAL_ACCESS_TOKEN`
+(for Release Please and downstream workflow triggering) and `NPM_TOKEN` (for npm publishing).
+`CHROMATIC_PROJECT_TOKEN` is optional; Chromatic is skipped when it is not set.
 
 ## License
 
