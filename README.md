@@ -6,7 +6,7 @@ A simple package for adding [Material Symbols](https://fonts.google.com/icons?ic
 
 ## Authors
 
-- [@ed-software](https://www.github.com/ed-software)
+- [@edjonesdev](https://www.github.com/edjonesdev)
 
 ## Installation
 
