@@ -5,12 +5,12 @@
   "type": "module",
   "types": "./dist/index.d.ts",
   "module": "./dist/index.es.js",
-  "main": "./dist/index.umd.js",
+  "main": "./dist/index.cjs",
   "exports": {
     ".": {
+      "types": "./dist/index.d.ts",
       "import": "./dist/index.es.js",
-      "require": "./dist/index.umd.js",
-      "types": "./dist/index.d.ts"
+      "require": "./dist/index.cjs"
     },
     "./sharp": "./dist/sharp.css",
     "./rounded": "./dist/rounded.css",
@@ -39,7 +39,8 @@
     "eslint": "eslint '**/*.{ts,tsx}'",
     "eslint:fix": "eslint '**/*.{ts,tsx}' --fix",
     "test": "vitest run",
-    "typecheck": "tsc --noEmit -p tsconfig.typecheck.json"
+    "typecheck": "tsc --noEmit -p tsconfig.typecheck.json",
+    "test:package": "node scripts/test-package.mjs"
   },
   "peerDependencies": {
     "react": "^18.2.0 || ^19.0.0",
@@ -79,7 +80,7 @@
   "description": "A simple package for adding Material Symbols to any React project.",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ed-software/react-material-symbols.git"
+    "url": "git+https://github.com/edjonesdev/react-material-symbols.git"
   },
   "keywords": [
     "Icons",
@@ -95,7 +96,7 @@
   },
   "license": "Apache-2.0",
   "bugs": {
-    "url": "https://github.com/ed-software/react-material-symbols/issues"
+    "url": "https://github.com/edjonesdev/react-material-symbols/issues"
   },
-  "homepage": "https://github.com/ed-software/react-material-symbols#readme"
+  "homepage": "https://github.com/edjonesdev/react-material-symbols#readme"
 }
