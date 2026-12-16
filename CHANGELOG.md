@@ -1,5 +1,13 @@
 # Changelog
 
+## [4.5.1](https://github.com/edjonesdev/react-material-symbols/compare/v4.5.0...v4.5.1) (2026-12-16)
+
+
+### Bug Fixes
+
+* restore Storybook stories and controls ([53f8a27](https://github.com/edjonesdev/react-material-symbols/commit/53f8a272a29b2530ae59a7500c240a3d02723109))
+* restore Storybook stories and controls ([1db92a4](https://github.com/edjonesdev/react-material-symbols/commit/1db92a4ec18723e0e7f7662ccc2ffdbd4775246f))
+
 ## [4.5.0](https://github.com/edjonesdev/react-material-symbols/compare/v4.4.0...v4.5.0) (2026-12-16)
 
 
