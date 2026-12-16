@@ -14,7 +14,7 @@ exports[`Icon > should render with props 1`] = `
 <DocumentFragment>
   <button
     class="material-symbols"
-    style="color: red; font-variation-settings: \\"FILL\\" 1, \\"wght\\" 100, \\"GRAD\\" 4, \\"opsz\\" 32; font-size: 32px;"
+    style="color: red; font-variation-settings: "FILL" 1, "wght" 100, "GRAD" 4, "opsz" 32; font-size: 32px;"
   >
     folder
   </button>

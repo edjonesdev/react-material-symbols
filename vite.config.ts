@@ -11,15 +11,13 @@ export default defineConfig({
 	},
 	build: {
 		lib: {
-			entry: resolve(__dirname, 'src/index.tsx'),
+			entry: resolve(import.meta.dirname, 'src/index.tsx'),
 			name: 'ReactMaterialSymbols',
 			formats: ['es', 'cjs', 'umd'],
 			fileName: (format) => (format === 'cjs' ? 'index.cjs' : `index.${format}.js`),
 		},
 		rollupOptions: {
-			// React is a peer dependency, so it must never be bundled into the library.
-			// Without this, the copy of React installed at build time is shipped to every
-			// consumer alongside their own.
+			// React is a peer dependency and must not be bundled into the library.
 			external: ['react', 'react-dom', 'react/jsx-runtime'],
 			output: {
 				globals: {
