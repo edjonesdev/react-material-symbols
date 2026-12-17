@@ -18,7 +18,35 @@ Install with npm
 
 Requires React 18.2 or React 19 (`react` and `react-dom` are peer dependencies).
 
-## Props
+## SVG icons
+
+Use per-icon SVG components when you only want the icons you import included in your application
+bundle. No font download or CSS import is required.
+
+```tsx
+import { FolderIcon } from 'react-material-symbols/svg/folder';
+
+export default function App() {
+	return <FolderIcon variant='rounded' filled size={24} color='red' />;
+}
+```
+
+The direct path above guarantees that only `FolderIcon` is loaded. You can also use named imports
+from `react-material-symbols/svg`; bundlers with ES module tree-shaking will remove unused icons.
+Every icon in `SymbolCodepoints` is available in all three design families and both fill states.
+
+| Prop      | Type                                  | Description                                                        |
+| :-------- | :------------------------------------ | :----------------------------------------------------------------- |
+| `variant` | `'outlined' \| 'rounded' \| 'sharp'` | **Default `'outlined'`**. Selects the design family.               |
+| `filled`  | `boolean \| undefined`                | **Default `false`**. Selects the filled SVG instead of the outline. |
+| `size`    | `number \| undefined`                 | **Default `24`**. Sets SVG width and height in pixels.             |
+| `color`   | `string \| undefined`                 | **Default `currentColor`**. Sets the color used by the SVG.        |
+
+Other standard SVG attributes, event handlers, `className`, `style`, `title`, and `ref` are also
+supported. SVG icons use weight 400, grade 0, and optical size 48. Use the font API below for
+arbitrary `weight`, `grade`, and optical-size customization.
+
+## Font icons and variable axes
 
 #### `type MaterialSymbolProps`
 
@@ -60,13 +88,15 @@ npm test
 npm run typecheck
 npm run build
 npm run test:package
+npm run test:svg-bundle
 npm run build-storybook
 ```
 
 ### Updating Material Symbols
 
-The fonts and icon-name union are generated from Google's official
-[`material-design-icons`](https://github.com/google/material-design-icons) repository:
+The fonts, icon-name union, and per-icon SVG modules are generated from Google's official
+[`material-design-icons`](https://github.com/google/material-design-icons) repository. Run
+`npm run generate:svg` after updating the fonts or checkout:
 
 ```bash
 npm run update:icons

@@ -16,3 +16,17 @@ for (const [format, MaterialSymbol] of [
 	}
 	console.log(`${format} export: OK`);
 }
+
+for (const format of ['ESM', 'CommonJS']) {
+	const { FolderIcon } =
+		format === 'ESM'
+			? await import('react-material-symbols/svg/folder')
+			: require('react-material-symbols/svg/folder');
+	const html = renderToStaticMarkup(
+		React.createElement(FolderIcon, { filled: true, variant: 'rounded', size: 32 })
+	);
+	if (!html.includes('<svg') || !html.includes('width="32"') || !html.includes('aria-hidden')) {
+		throw new Error(`${format} SVG export rendered unexpected output: ${html}`);
+	}
+	console.log(`${format} SVG export: OK`);
+}

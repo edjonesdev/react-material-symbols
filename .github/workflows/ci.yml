@@ -47,6 +47,9 @@ jobs:
       - name: Test package exports
         run: npm run test:package
 
+      - name: Test SVG tree-shaking
+        run: npm run test:svg-bundle
+
       - name: Check package contents
         run: npm pack --dry-run
 

@@ -12,12 +12,25 @@
       "import": "./dist/index.es.js",
       "require": "./dist/index.cjs"
     },
+    "./svg": {
+      "types": "./dist/svg/index.d.ts",
+      "import": "./dist/svg/index.js",
+      "require": "./dist/svg/index.cjs"
+    },
+    "./svg/*": {
+      "types": "./dist/svg/icons/*.d.ts",
+      "import": "./dist/svg/icons/*.js",
+      "require": "./dist/svg/icons/*.cjs"
+    },
     "./sharp": "./dist/sharp.css",
     "./rounded": "./dist/rounded.css",
     "./outlined": "./dist/outlined.css"
   },
   "files": [
     "dist/**/*"
+  ],
+  "sideEffects": [
+    "**/*.css"
   ],
   "contributors": [
     {
@@ -28,19 +41,21 @@
     "node": ">=14.0.0"
   },
   "scripts": {
-    "dev": "vite",
-    "build": "vite build && tsc --outDir dist --emitDeclarationOnly",
+    "dev": "npm run generate:svg && vite",
+    "build": "npm run generate:svg && vite build && vite build --config vite.svg.config.ts && SVG_FORMAT=cjs vite build --config vite.svg.config.ts && tsc --outDir dist --emitDeclarationOnly",
     "preview": "vite preview",
-    "storybook": "storybook dev -p 6006",
-    "build-storybook": "storybook build",
+    "storybook": "npm run generate:svg && storybook dev -p 6006",
+    "build-storybook": "npm run generate:svg && storybook build",
     "chromatic": "chromatic --exit-zero-on-changes",
     "prettier:check": "prettier --check '**/*.{js,mjs,ts,tsx}'",
     "prettier:write": "prettier --write '**/*.{js,mjs,ts,tsx}'",
     "eslint": "eslint '**/*.{ts,tsx}'",
     "eslint:fix": "eslint '**/*.{ts,tsx}' --fix",
-    "test": "vitest run",
-    "typecheck": "tsc --noEmit -p tsconfig.typecheck.json",
+    "test": "npm run generate:svg && vitest run",
+    "typecheck": "npm run generate:svg && tsc --noEmit -p tsconfig.typecheck.json",
     "test:package": "node scripts/test-package.mjs",
+    "test:svg-bundle": "node scripts/test-svg-bundle.mjs",
+    "generate:svg": "node scripts/generate-svg-icons.mjs",
     "update:icons": "node scripts/update-icons.mjs"
   },
   "peerDependencies": {
@@ -61,6 +76,7 @@
     "chromatic": "^19.0.0",
     "eslint": "^10.17.0",
     "eslint-plugin-storybook": "^11.0.6",
+    "fontkit": "^3.1.1",
     "jsdom": "^31.3.0",
     "prettier": "^3.10.3",
     "react": "^19.3.1",

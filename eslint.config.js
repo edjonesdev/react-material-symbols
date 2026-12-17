@@ -4,7 +4,7 @@ import tseslint from 'typescript-eslint';
 
 export default tseslint.config(
 	{
-		ignores: ['dist/**', 'storybook-static/**'],
+		ignores: ['dist/**', 'storybook-static/**', 'src/svg/icons/**'],
 	},
 	{
 		files: ['**/*.{ts,tsx}'],
