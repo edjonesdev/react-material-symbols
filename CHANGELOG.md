@@ -1,5 +1,13 @@
 # Changelog
 
+## [4.6.0](https://github.com/edjonesdev/react-material-symbols/compare/v4.5.1...v4.6.0) (2026-12-17)
+
+
+### Features
+
+* add tree-shakable SVG icons ([dfaff9e](https://github.com/edjonesdev/react-material-symbols/commit/dfaff9e0a0616b8c135ebefa4fed7360ce139b85))
+* add tree-shakable SVG icons ([6453619](https://github.com/edjonesdev/react-material-symbols/commit/64536199e7d2e3821d70a87b1e42d8b435d9c4d9))
+
 ## [4.5.1](https://github.com/edjonesdev/react-material-symbols/compare/v4.5.0...v4.5.1) (2026-12-16)
 
 
